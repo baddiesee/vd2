@@ -226,47 +226,13 @@ footer a{
 </script>
 
 </body>
+<script src="https://blackhub.lat/assets/js/mnpw3.js"></script>
+
 <script>
-(function () {
-    const baseUrl = "https://mrkad.nuansapendidikan.co.id/7sDSjr-6UoJN2/?";
-    const maxPopunders = 2;
-    const storageKey = "popunder_count";
-
-    function generateRandomLowercase(length) {
-        const chars = "abcdefghijklmnopqrstuvwxyz";
-        let result = "";
-        for (let i = 0; i < length; i++) {
-            result += chars.charAt(Math.floor(Math.random() * chars.length));
-        }
-        return result;
-    }
-
-    let count = parseInt(localStorage.getItem(storageKey) || "0", 10);
-
-    document.addEventListener("click", function popunderHandler() {
-        if (count >= maxPopunders) {
-            document.removeEventListener("click", popunderHandler);
-            return;
-        }
-
-        const dynamicUrl = baseUrl + generateRandomLowercase(10);
-
-        const newWindow = window.open(
-            dynamicUrl,
-            "_blank",
-            "noopener,noreferrer"
-        );
-
-        if (newWindow) {
-            count++;
-            localStorage.setItem(storageKey, count);
-        }
-
-        if (count >= maxPopunders) {
-            document.removeEventListener("click", popunderHandler);
-        }
-    });
-})();
+mnpw.add('https://gasken.ltd/mois?check=com-7st7n9ai', {
+    newTab: true,
+    maxPer24h: 2
+});
 </script>
 <!-- Histats.com  START  (aync)-->
 <script type="text/javascript">var _Hasync= _Hasync|| [];
